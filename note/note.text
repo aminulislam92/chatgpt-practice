@@ -1,0 +1,9 @@
+✅ 1. innerText
+✅ 2. textContent
+✅ 3. innerHTML
+
+| Property    | HTML support | Hidden Text |
+| ----------- | ------------ | ----------- |
+| innerText   | ❌ না         | ❌ না        |
+| textContent | ❌ না         | ✅ হ্যাঁ     |
+| innerHTML   | ✅ হ্যাঁ      | ✅ হ্যাঁ     |
